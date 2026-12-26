@@ -1,0 +1,142 @@
+<!-- Ramz.key — 2026 Question Papers section
+     Upload this HTML file to your repository, then upload the five PDFs
+     into a folder named: 2026-question-papers
+-->
+<section class="qp-2026" aria-labelledby="qp-2026-title">
+  <div class="qp-2026__header">
+    <span class="qp-2026__eyebrow">RAMZ.KEY • CLASS 10</span>
+    <h2 id="qp-2026-title">2026 Question Papers</h2>
+    <p>Choose a subject to open its 2026 question paper.</p>
+  </div>
+
+  <div class="qp-2026__grid">
+    <a class="qp-2026__card" href="2026-question-papers/Tamil_QP_2026.pdf" target="_blank" rel="noopener">
+      <span class="qp-2026__subject">தமிழ்</span>
+      <strong>Tamil</strong>
+      <span class="qp-2026__meta">2026 Question Paper</span>
+      <span class="qp-2026__action">Open PDF ↗</span>
+    </a>
+
+    <a class="qp-2026__card" href="2026-question-papers/English_QP_2026.pdf" target="_blank" rel="noopener">
+      <span class="qp-2026__subject">EN</span>
+      <strong>English</strong>
+      <span class="qp-2026__meta">2026 Question Paper</span>
+      <span class="qp-2026__action">Open PDF ↗</span>
+    </a>
+
+    <a class="qp-2026__card" href="2026-question-papers/Maths_QP_2026.pdf" target="_blank" rel="noopener">
+      <span class="qp-2026__subject">∑</span>
+      <strong>Mathematics</strong>
+      <span class="qp-2026__meta">2026 Question Paper</span>
+      <span class="qp-2026__action">Open PDF ↗</span>
+    </a>
+
+    <a class="qp-2026__card" href="2026-question-papers/Science_QP_2026.pdf" target="_blank" rel="noopener">
+      <span class="qp-2026__subject">⚛</span>
+      <strong>Science</strong>
+      <span class="qp-2026__meta">2026 Question Paper</span>
+      <span class="qp-2026__action">Open PDF ↗</span>
+    </a>
+
+    <a class="qp-2026__card" href="2026-question-papers/Social_Science_QP_2026.pdf" target="_blank" rel="noopener">
+      <span class="qp-2026__subject">◎</span>
+      <strong>Social Science</strong>
+      <span class="qp-2026__meta">2026 Question Paper</span>
+      <span class="qp-2026__action">Open PDF ↗</span>
+    </a>
+  </div>
+</section>
+
+<style>
+  .qp-2026 {
+    --qp-purple: #6d35c7;
+    --qp-purple-dark: #51249f;
+    box-sizing: border-box;
+    width: 100%;
+    padding: clamp(20px, 4vw, 34px);
+    margin: 24px 0;
+    color: #24202d;
+    background: #fff;
+    border: 1px solid #eee8f7;
+    border-radius: 22px;
+    font-family: inherit;
+  }
+  .qp-2026 *,
+  .qp-2026 *::before,
+  .qp-2026 *::after { box-sizing: border-box; }
+  .qp-2026__header { margin-bottom: 22px; }
+  .qp-2026__eyebrow {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: var(--qp-purple);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .12em;
+  }
+  .qp-2026__header h2 {
+    margin: 0 0 7px;
+    font-size: clamp(23px, 4vw, 30px);
+    line-height: 1.2;
+    font-weight: 800;
+  }
+  .qp-2026__header p {
+    margin: 0;
+    color: #77717f;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .qp-2026__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+    gap: 13px;
+  }
+  .qp-2026__card {
+    display: flex;
+    min-height: 170px;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px;
+    color: inherit;
+    text-decoration: none;
+    background: #faf8fd;
+    border: 1px solid #eee7f7;
+    border-radius: 16px;
+    transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+  }
+  .qp-2026__card:hover,
+  .qp-2026__card:focus-visible {
+    transform: translateY(-3px);
+    border-color: #c9b2ed;
+    box-shadow: 0 8px 22px rgba(81, 36, 159, .10);
+    outline: none;
+  }
+  .qp-2026__subject {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    margin-bottom: 13px;
+    place-items: center;
+    color: #fff;
+    background: var(--qp-purple);
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 800;
+  }
+  .qp-2026__card strong { font-size: 16px; }
+  .qp-2026__meta {
+    margin-top: 5px;
+    color: #77717f;
+    font-size: 12px;
+  }
+  .qp-2026__action {
+    margin-top: auto;
+    padding-top: 16px;
+    color: var(--qp-purple-dark);
+    font-size: 13px;
+    font-weight: 800;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .qp-2026__card { transition: none; }
+    .qp-2026__card:hover { transform: none; }
+  }
+</style>
